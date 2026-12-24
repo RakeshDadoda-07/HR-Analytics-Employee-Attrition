@@ -1,34 +1,18 @@
-cd C:\HR-Analytics-Employee-Attrition
-
-@"
-from pathlib import Path
-
-readme = '''<div align="center">
-
 # HR Analytics – Employee Attrition Prediction
 
 ### Turning Workforce Data into Actionable HR Insights
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange)
-![Status](https://img.shields.io/badge/Project-Completed-success)
-
-</div>
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Scikit--Learn-orange)
+![Status](https://img.shields.io/badge/Status-Completed-success)
 
 ---
 
 ## Project Overview
 
-An end-to-end HR Analytics and Machine Learning project designed to analyze employee attrition patterns and identify employees who may be at risk of leaving an organization.
+An end-to-end HR Analytics and Machine Learning project focused on analyzing employee attrition patterns and predicting employee turnover.
 
-## Business Objectives
-
-- Analyze employee attrition patterns.
-- Identify factors associated with employee turnover.
-- Compare machine learning models.
-- Predict employee attrition.
-- Generate actionable HR insights.
+The project uses data analysis, visualization, and classification algorithms to generate insights that support HR decision-making.
 
 ## Dataset Overview
 
@@ -39,7 +23,15 @@ An end-to-end HR Analytics and Machine Learning project designed to analyze empl
 | Employees Stayed | 1,233 |
 | Attrition Rate | 16.12% |
 
-## Model Performance
+## Machine Learning Models
+
+Three classification algorithms were evaluated:
+
+- Logistic Regression
+- Random Forest
+- Gradient Boosting
+
+### Model Performance
 
 | Model | Accuracy | Precision | Recall | F1 Score |
 |---|---:|---:|---:|---:|
@@ -53,13 +45,12 @@ An end-to-end HR Analytics and Machine Learning project designed to analyze empl
 
 - Employee attrition distribution
 - Department-wise attrition
-- Age and attrition patterns
-- Monthly income analysis
+- Age and income analysis
 - Job satisfaction
 - Overtime analysis
 - Employee tenure analysis
 
-### Visualizations
+## Visualizations
 
 ![Attrition Distribution](reports/01_attrition_distribution.png)
 
@@ -77,14 +68,16 @@ An end-to-end HR Analytics and Machine Learning project designed to analyze empl
 
 ## Technology Stack
 
-- Python
-- Pandas and NumPy
-- Matplotlib, Seaborn and Plotly
-- Scikit-learn
-- Streamlit
-- Joblib
-- Pytest
-- Git and GitHub
+| Category | Tools |
+|---|---|
+| Programming | Python |
+| Data Analysis | Pandas, NumPy |
+| Visualization | Matplotlib, Seaborn, Plotly |
+| Machine Learning | Scikit-learn |
+| Dashboard | Streamlit |
+| Model Storage | Joblib |
+| Testing | Pytest |
+| Version Control | Git, GitHub |
 
 ## Project Structure
 
@@ -100,3 +93,54 @@ HR-Analytics-Employee-Attrition/
 ├── tests/
 ├── requirements.txt
 └── README.md
+```
+
+## Installation
+
+Clone repository:
+
+```bash
+git clone https://github.com/RakeshDadoda-07/HR-Analytics-Employee-Attrition.git
+cd HR-Analytics-Employee-Attrition
+```
+
+Create environment:
+
+```bash
+python -m venv venv
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run dashboard:
+
+```bash
+streamlit run app/app.py
+```
+
+Run tests:
+
+```bash
+pytest -v
+```
+
+## Key Learnings
+
+- Exploratory Data Analysis
+- Data Cleaning and Preprocessing
+- Machine Learning Classification
+- Model Evaluation
+- Data Visualization
+- Interactive Dashboard Development
+
+## Author
+
+**Rakesh Dadoda**
+
+B.Sc. Data Science | Data Analytics | Machine Learning | Python
+
+GitHub: [RakeshDadoda-07](https://github.com/RakeshDadoda-07)
